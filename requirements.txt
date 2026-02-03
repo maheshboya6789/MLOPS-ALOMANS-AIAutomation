@@ -1,0 +1,10 @@
+numpy
+pandas
+scikit-learn
+matplotlib
+seaborn
+mlflow
+dvc
+python-dotenv
+ipykernel
+pytest
